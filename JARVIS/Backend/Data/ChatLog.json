@@ -1,0 +1,26 @@
+[
+    {
+        "role": "user",
+        "content": "stock price of tata motors"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current stock price of Tata Motors is as follows:\n\n* Open: \u20b9651.10\n* Previous Close: \u20b9653.75\n* UC Limit: \u20b90.00\n* LC Limit: \u20b90.00\n* Volume: 11,212,223\n* VWAP: \u20b90.00\n* Mkt Cap (Rs. Cr.): \u20b9240,820\n\nAlternatively, another source indicates that the current stock price of Tata Motors is:\n\n* \u20b9664, with a percentage change of 1.48%\n\nPlease note that these prices may have changed since the data was last updated. If you need the most recent prices, I suggest checking a financial website or a reliable stock market platform for the latest information."
+    },
+    {
+        "role": "user",
+        "content": "stock price of amazon"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current stock price of Amazon (AMZN) is:\n\n* Previous Close: $221.47\n* 52 Week High: $242.52\n* 52 Week Low: $161.38\n\nAnother source indicates that the current stock price of Amazon (AMZN) is:\n\n* $222.09\n\nPlease note that these prices may have changed since the data was last updated. If you need the most recent prices, I suggest checking a financial website or a reliable stock market platform for the latest information."
+    },
+    {
+        "role": "user",
+        "content": "STOCK PRICE OF TATA MOTORS"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the current stock price of Tata Motors is:\n\n* Open: \u20b9651.10\n* Previous Close: \u20b9653.75\n* UC Limit: \u20b9719.10\n* LC Limit: \u20b9588.40\n* Volume: 11,212,223\n* VWAP: \u20b9655.37\n* Mkt Cap (Rs. Cr.): \u20b9240,820\n\nAlternatively, another source indicates that the current stock price of Tata Motors is:\n\n* \u20b9664, with a percentage change of 1.48%\n\nPlease note that these prices may have changed since the data was last updated. If you need the most recent prices, I suggest checking a financial website or a reliable stock market platform for the latest information."
+    }
+]

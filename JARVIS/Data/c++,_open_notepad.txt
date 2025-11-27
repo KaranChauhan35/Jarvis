@@ -1,0 +1,37 @@
+**Welcome, KaranChauhan!**
+
+Opening Notepad using C++ can be achieved by using the `ShellExecute` function from the `shell32` library. Here's a simple code snippet that does exactly that:
+
+```cpp
+#include <Windows.h>
+#include <shellapi.h>
+
+int main() {
+    // Open Notepad
+    ShellExecuteA(NULL, "open", "notepad.exe", NULL, NULL, SW_SHOW);
+    return 0;
+}
+```
+
+**Explanation:**
+
+*   We include the necessary libraries: `Windows.h` for Windows API functions and `shellapi.h` for the `ShellExecute` function.
+*   We define the `main` function, where the magic happens.
+*   `ShellExecuteA` is a function from the `shellapi.h` library. It's used to execute a new process. The arguments are:
+    *   `hWnd`: Handle of the window associated with the process. In this case, `NULL` means the process will be executed without associating it with any window.
+    *   `lpOperation`: The operation to perform. We use `"open"` to open Notepad.
+    *   `lpFile`: The path to the executable file. In this case, `"notepad.exe"` is the Notepad executable.
+    *   `lpParameters`: Additional parameters for the executable. We use `NULL` since we don't have any parameters.
+    *   `lpDirectory`: The directory in which to open the process. We use `NULL` since we don't want to change the current directory.
+    *   `nShowCmd`: The show command for the new window. We use `SW_SHOW` to show the window.
+
+**Compile and Run:**
+
+To compile and run this code, follow these steps:
+
+1.  Save the code in a file with a `.cpp` extension (e.g., `notepad_opener.cpp`).
+2.  Open a terminal or command prompt and navigate to the directory where you saved the file.
+3.  Compile the code using the following command: `g++ notepad_opener.cpp -o notepad_opener.exe`
+4.  Run the compiled executable by typing: `notepad_opener.exe`
+
+Notepad should now open, and the C++ code will have successfully executed the `ShellExecute` function to open it!
